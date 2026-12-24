@@ -28,7 +28,7 @@ dependencies:
     sdk: flutter
   
   # File & Image Handling
-  image_picker: ^1.0.4
+  image_picker: ^1.2.4
   file_picker: ^6.1.0
   
   # Database & Storage (for future backend integration)
