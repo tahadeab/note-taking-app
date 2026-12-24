@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 /// Enum for theme modes
-enum ThemeMode {
+enum AppThemeMode {
   light,
   dark,
   system,
@@ -10,18 +10,18 @@ enum ThemeMode {
 
 /// State class for theme management
 class ThemeState {
-  final ThemeMode mode;
+  final AppThemeMode mode;
   final Color accentColor;
   final bool useSystemTheme;
 
   const ThemeState({
-    this.mode = ThemeMode.system,
+    this.mode = AppThemeMode.system,
     this.accentColor = const Color(0xFF6200EE),
     this.useSystemTheme = true,
   });
 
   ThemeState copyWith({
-    ThemeMode? mode,
+    AppThemeMode? mode,
     Color? accentColor,
     bool? useSystemTheme,
   }) {
@@ -37,7 +37,7 @@ class ThemeState {
     if (useSystemTheme) {
       return MediaQuery.of(context).platformBrightness == Brightness.dark;
     }
-    return mode == ThemeMode.dark;
+    return mode == AppThemeMode.dark;
   }
 }
 
@@ -47,18 +47,18 @@ class ThemeNotifier extends StateNotifier<ThemeState> {
 
   /// Toggle between light and dark mode
   void toggleTheme() {
-    final newMode = state.mode == ThemeMode.light ? ThemeMode.dark : ThemeMode.light;
+    final newMode = state.mode == AppThemeMode.light ? AppThemeMode.dark : AppThemeMode.light;
     state = state.copyWith(mode: newMode, useSystemTheme: false);
   }
 
   /// Set theme mode
-  void setThemeMode(ThemeMode mode) {
+  void setThemeMode(AppThemeMode mode) {
     state = state.copyWith(mode: mode);
   }
 
   /// Use system theme
   void useSystemTheme() {
-    state = state.copyWith(mode: ThemeMode.system, useSystemTheme: true);
+    state = state.copyWith(mode: AppThemeMode.system, useSystemTheme: true);
   }
 
   /// Set accent color
@@ -67,7 +67,7 @@ class ThemeNotifier extends StateNotifier<ThemeState> {
   }
 
   /// Get current theme mode
-  ThemeMode getThemeMode() => state.mode;
+  AppThemeMode getThemeMode() => state.mode;
 
   /// Check if using system theme
   bool isUsingSystemTheme() => state.useSystemTheme;
