@@ -36,38 +36,38 @@ A professional, feature-rich note-taking application built with Flutter and Dart
 
 ```
 lib/
-Γö£ΓöÇΓöÇ main.dart                          # Application entry point
-Γö£ΓöÇΓöÇ models/
-Γöé   ΓööΓöÇΓöÇ note.dart                      # Data models (Note, Notebook, Tag, Reminder)
-Γö£ΓöÇΓöÇ providers/
-Γöé   Γö£ΓöÇΓöÇ note_provider.dart             # Riverpod state management for notes
-Γöé   ΓööΓöÇΓöÇ theme_provider.dart            # Theme state management
-Γö£ΓöÇΓöÇ screens/
-Γöé   Γö£ΓöÇΓöÇ home_screen.dart               # Home screen with recent/pinned notes
-Γöé   Γö£ΓöÇΓöÇ note_list_screen.dart          # All notes with filtering
-Γöé   Γö£ΓöÇΓöÇ note_editor_screen.dart        # Rich text editor
-Γöé   Γö£ΓöÇΓöÇ search_screen.dart             # Search interface
-Γöé   Γö£ΓöÇΓöÇ reminders_screen.dart          # Reminders management
-Γöé   Γö£ΓöÇΓöÇ notebooks_screen.dart          # Notebooks/folders view
-Γöé   Γö£ΓöÇΓöÇ tags_screen.dart               # Tags management
-Γöé   ΓööΓöÇΓöÇ settings_screen.dart           # App settings
-Γö£ΓöÇΓöÇ widgets/
-Γöé   Γö£ΓöÇΓöÇ note_card.dart                 # Note card and list item widgets
-Γöé   Γö£ΓöÇΓöÇ rich_text_toolbar.dart         # Text formatting toolbar
-Γöé   Γö£ΓöÇΓöÇ filter_and_sort_widget.dart    # Filter and sort UI
-Γöé   ΓööΓöÇΓöÇ app_drawer.dart                # Navigation drawer
-Γö£ΓöÇΓöÇ themes/
-Γöé   ΓööΓöÇΓöÇ app_theme.dart                 # Light and dark theme definitions
-Γö£ΓöÇΓöÇ utils/
-Γöé   Γö£ΓöÇΓöÇ app_constants.dart             # Application constants
-Γöé   ΓööΓöÇΓöÇ responsive_helper.dart         # Responsive design utilities
-Γö£ΓöÇΓöÇ l10n/
-Γöé   ΓööΓöÇΓöÇ app_localizations.dart         # Localization strings (EN & AR)
-ΓööΓöÇΓöÇ assets/
-    Γö£ΓöÇΓöÇ images/                        # Image assets
-    Γö£ΓöÇΓöÇ icons/                         # Icon assets
-    Γö£ΓöÇΓöÇ fonts/                         # Custom fonts
-    ΓööΓöÇΓöÇ animations/                    # Animation assets
+├── main.dart                          # Application entry point
+├── models/
+│   └── note.dart                      # Data models (Note, Notebook, Tag, Reminder)
+├── providers/
+│   ├── note_provider.dart             # Riverpod state management for notes
+│   └── theme_provider.dart            # Theme state management
+├── screens/
+│   ├── home_screen.dart               # Home screen with recent/pinned notes
+│   ├── note_list_screen.dart          # All notes with filtering
+│   ├── note_editor_screen.dart        # Rich text editor
+│   ├── search_screen.dart             # Search interface
+│   ├── reminders_screen.dart          # Reminders management
+│   ├── notebooks_screen.dart          # Notebooks/folders view
+│   ├── tags_screen.dart               # Tags management
+│   └── settings_screen.dart           # App settings
+├── widgets/
+│   ├── note_card.dart                 # Note card and list item widgets
+│   ├── rich_text_toolbar.dart         # Text formatting toolbar
+│   ├── filter_and_sort_widget.dart    # Filter and sort UI
+│   └── app_drawer.dart                # Navigation drawer
+├── themes/
+│   └── app_theme.dart                 # Light and dark theme definitions
+├── utils/
+│   ├── app_constants.dart             # Application constants
+│   └── responsive_helper.dart         # Responsive design utilities
+├── l10n/
+│   └── app_localizations.dart         # Localization strings (EN & AR)
+└── assets/
+    ├── images/                        # Image assets
+    ├── icons/                         # Icon assets
+    ├── fonts/                         # Custom fonts
+    └── animations/                    # Animation assets
 ```
 
 ## Technology Stack
