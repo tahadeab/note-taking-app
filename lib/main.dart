@@ -60,14 +60,14 @@ class MyApp extends ConsumerWidget {
     );
   }
 
-  /// Get theme mode based on ThemeMode enum
-  ThemeMode _getThemeMode(ThemeMode mode, BuildContext context) {
+  /// Maps the app theme mode to Flutter's ThemeMode.
+  ThemeMode _getThemeMode(AppThemeMode mode, BuildContext context) {
     switch (mode) {
-      case ThemeMode.light:
+      case AppThemeMode.light:
         return ThemeMode.light;
-      case ThemeMode.dark:
+      case AppThemeMode.dark:
         return ThemeMode.dark;
-      case ThemeMode.system:
+      case AppThemeMode.system:
         return ThemeMode.system;
     }
   }
