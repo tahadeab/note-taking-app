@@ -46,21 +46,21 @@ class _SettingsScreenState extends ConsumerState<SettingsScreen> {
                 children: [
                   _ThemeOption(
                     title: localizations.lightMode,
-                    isSelected: themeState.mode == ThemeMode.light,
+                    isSelected: themeState.mode == AppThemeMode.light,
                     onTap: () {
-                      ref.read(themeProvider.notifier).setThemeMode(ThemeMode.light);
+                      ref.read(themeProvider.notifier).setThemeMode(AppThemeMode.light);
                     },
                   ),
                   _ThemeOption(
                     title: localizations.darkMode,
-                    isSelected: themeState.mode == ThemeMode.dark,
+                    isSelected: themeState.mode == AppThemeMode.dark,
                     onTap: () {
-                      ref.read(themeProvider.notifier).setThemeMode(ThemeMode.dark);
+                      ref.read(themeProvider.notifier).setThemeMode(AppThemeMode.dark);
                     },
                   ),
                   _ThemeOption(
                     title: localizations.systemTheme,
-                    isSelected: themeState.mode == ThemeMode.system,
+                    isSelected: themeState.mode == AppThemeMode.system,
                     onTap: () {
                       ref.read(themeProvider.notifier).useSystemTheme();
                     },
