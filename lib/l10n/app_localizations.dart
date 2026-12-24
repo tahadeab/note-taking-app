@@ -1,3 +1,5 @@
+import 'dart:ui' show Locale;
+
 import 'package:intl/intl.dart';
 
 /// AppLocalizations class provides localized strings for the application.
@@ -67,6 +69,7 @@ class AppLocalizations {
   String get deleteNoteConfirm => isArabic 
       ? 'هل أنت متأكد من رغبتك في حذف هذه الملاحظة؟' 
       : 'Are you sure you want to delete this note?';
+  String get noteDeletedSuccess => isArabic ? 'تم حذف الملاحظة بنجاح' : 'Note deleted successfully';
 
   // ==================== Formatting ====================
   String get bold => isArabic ? 'غامق' : 'Bold';
