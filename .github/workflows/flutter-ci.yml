@@ -34,7 +34,7 @@ jobs:
           yes | flutter doctor --android-licenses >/dev/null 2>&1 || true
           flutter build apk --release
       - name: Upload APK artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: note-taking-app-release-apk
           path: build/app/outputs/flutter-apk/app-release.apk
