@@ -177,7 +177,7 @@ class AppTheme {
           color: Colors.grey[600],
         ),
       ),
-      cardTheme: CardTheme(
+      cardTheme: CardThemeData(
         color: _lightSurfaceColor,
         elevation: 1,
         shape: RoundedRectangleBorder(
@@ -365,7 +365,7 @@ class AppTheme {
           color: Colors.grey[600],
         ),
       ),
-      cardTheme: CardTheme(
+      cardTheme: CardThemeData(
         color: _darkSurfaceColor,
         elevation: 1,
         shape: RoundedRectangleBorder(
