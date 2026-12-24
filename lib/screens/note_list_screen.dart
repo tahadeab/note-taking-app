@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:note_taking_app/l10n/app_localizations.dart';
+import 'package:note_taking_app/models/note.dart';
 import 'package:note_taking_app/providers/note_provider.dart';
 import 'package:note_taking_app/utils/responsive_helper.dart';
 import 'package:note_taking_app/widgets/filter_and_sort_widget.dart';
@@ -253,5 +254,3 @@ class _NotesListView extends StatelessWidget {
     }
   }
 }
-
-import 'package:note_taking_app/models/note.dart';
