@@ -2,6 +2,10 @@
 
 # Flutter Note Taking App
 
+[![Flutter CI](https://github.com/tahadeab/note-taking-app/actions/workflows/flutter-ci.yml/badge.svg)](https://github.com/tahadeab/note-taking-app/actions/workflows/flutter-ci.yml)
+[![Release](https://img.shields.io/github/v/release/tahadeab/note-taking-app?style=flat&logo=github)](https://github.com/tahadeab/note-taking-app/releases/latest)
+[![CodeQL](https://github.com/tahadeab/note-taking-app/actions/workflows/codeql.yml/badge.svg)](https://github.com/tahadeab/note-taking-app/actions/workflows/codeql.yml)
+
 A professional, feature-rich note-taking application built with Flutter and Dart. This app provides a complete solution for organizing, managing, and editing notes with support for rich text formatting, multiple languages (English & Arabic with RTL support), and responsive design for phones and tablets.
 
 ## Features
@@ -287,4 +291,3 @@ This project follows:
 ## License
 
 This project is licensed under the MIT License - see the LICENSE file for details.
-
