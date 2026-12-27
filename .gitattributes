@@ -1,0 +1,6 @@
+# The Flutter app (Dart) is the primary product of this repository.
+# The companion React/Vite workspace under client/, server/ and shared/ is
+# kept for web experiments; exclude it from GitHub language statistics.
+client/** linguist-detectable=false
+server/** linguist-detectable=false
+shared/** linguist-detectable=false

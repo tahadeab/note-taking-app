@@ -2,11 +2,15 @@
 
 # Flutter Note Taking App
 
+> **In 30 seconds:** a bilingual (Arabic RTL / English) note-taking app built with Flutter & Dart — rich-text editor, notebooks, tags, reminders, attachments, search, dark/light themes and Material 3. **Try it:** [download the latest APK](https://github.com/tahadeab/note-taking-app/releases/latest).
+
 [![Flutter CI](https://github.com/tahadeab/note-taking-app/actions/workflows/flutter-ci.yml/badge.svg)](https://github.com/tahadeab/note-taking-app/actions/workflows/flutter-ci.yml)
 [![Release](https://img.shields.io/github/v/release/tahadeab/note-taking-app?style=flat&logo=github)](https://github.com/tahadeab/note-taking-app/releases/latest)
 [![CodeQL](https://github.com/tahadeab/note-taking-app/actions/workflows/codeql.yml/badge.svg)](https://github.com/tahadeab/note-taking-app/actions/workflows/codeql.yml)
 
 A professional, feature-rich note-taking application built with Flutter and Dart. This app provides a complete solution for organizing, managing, and editing notes with support for rich text formatting, multiple languages (English & Arabic with RTL support), and responsive design for phones and tablets.
+
+> **Repository layout note:** the **Flutter app is the primary product** (`lib/`, `android/`, `ios/`, `web/`, `pubspec.yaml`). The root `client/`, `server/` and `shared/` folders are a companion React/Vite web workspace kept in the same monorepo; they are excluded from GitHub's language statistics via `.gitattributes` and are not required to build the APK.
 
 ## Features
 
